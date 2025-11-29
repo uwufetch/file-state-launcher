@@ -17,7 +17,7 @@ For demonstration purposes, the path of `src\init.lua` will be `C:\Users\User\De
 
  1. Using command prompt or powershell, navigate to your `exelua` installation.
  2. Inside of the `exelua` directory, run `exelua` with the path of `src\init.lua` and desired packaged `.exe` name.
- 3. Your packaged executable will be made in the same path as `init.lua`
+ 3. Your packaged executable will be made in the same directory as `exelua`
 
 Example:
 
